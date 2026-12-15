@@ -1,0 +1,167 @@
+.accommodation-hero {
+    height: 350px;
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url("../images/lodge.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.accommodation-hero-content h1 {
+    font-size: 48px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.accommodation-hero-content p {
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+
+.accommodation-intro {
+    text-align: center;
+    padding: 55px 20px 35px;
+}
+
+    .accommodation-intro h2 {
+        font-size: 30px;
+        color: #354735;
+        margin-bottom: 18px;
+    }
+
+    .accommodation-intro p {
+        max-width: 750px;
+        margin: auto;
+        line-height: 1.8;
+        color: #625D52;
+    }
+
+.lodge-list {
+    max-width: 1100px;
+    margin: 35px auto 70px;
+    padding: 0 20px;
+}
+
+    .lodge-list > h2 {
+        font-size: 28px;
+        color: #354735;
+        margin-bottom: 25px;
+    }
+
+.lodge-card {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background-color: #F5F0E6;
+    padding: 18px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+    .lodge-card:hover {
+        transform: translateY(-3px);
+    }
+
+.lodge-image {
+    position: relative;
+    width: 35%;
+    height: 210px;
+    flex-shrink: 0;
+}
+
+    .lodge-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 8px;
+        display: block;
+    }
+
+.image-disclaimer {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 5px 8px;
+    font-size: 10px;
+    border-radius: 3px;
+    z-index: 2;
+}
+
+.lodge-info {
+    flex: 1;
+}
+
+    .lodge-info h3 {
+        color: #354735;
+        font-size: 23px;
+        margin-bottom: 8px;
+    }
+
+    .lodge-info .location {
+        color: #8B6841;
+        font-size: 14px;
+        margin-bottom: 12px;
+    }
+
+    .lodge-info p {
+        color: #625D52;
+        line-height: 1.7;
+        margin-bottom: 18px;
+    }
+
+    .lodge-info a {
+        display: inline-block;
+        background-color: #354735;
+        color: #F5F0E6;
+        text-decoration: none;
+        padding: 11px 20px;
+        border-radius: 5px;
+        font-size: 14px;
+        transition: background-color 0.3s;
+    }
+
+        .lodge-info a:hover {
+            background-color: #657957;
+        }
+
+@media (max-width: 700px) {
+
+    .accommodation-hero {
+        height: 300px;
+    }
+
+    .accommodation-hero-content h1 {
+        font-size: 36px;
+    }
+
+    .accommodation-hero-content p {
+        font-size: 15px;
+        padding: 0 15px;
+    }
+
+    .accommodation-intro {
+        padding: 40px 20px 25px;
+    }
+
+    .lodge-card {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 18px;
+    }
+
+    .lodge-image {
+        width: 100%;
+    }
+
+    .lodge-info h3 {
+        font-size: 21px;
+    }
+}
