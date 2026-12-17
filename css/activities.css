@@ -105,6 +105,9 @@
     color: #8B6841;
     cursor: pointer;
     transition: transform 0.2s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
     .like-button:hover {
