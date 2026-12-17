@@ -27,6 +27,7 @@
     border-radius: 10px;
     box-shadow: 0 3px 10px rgba(0,0,0,0.05);
     transition: transform 0.3s ease;
+    position: relative;
 }
 
     .experience-card:hover {
@@ -89,6 +90,30 @@
         .experience-info a:hover {
             background-color: #657957;
         }
+
+.like-button {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 5;
+    background-color: rgba(245, 240, 230, 0.9);
+    border: none;
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+    font-size: 25px;
+    color: #8B6841;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+    .like-button:hover {
+        transform: scale(1.1);
+    }
+
+    .like-button.liked {
+        color: #C0392B;
+    }
 
 
 @media (max-width: 700px) {
